@@ -1,0 +1,12 @@
+{
+  "content": [
+    {
+      "id": 1,
+      "name": "Servidores de teste",
+      "status": "ACTIVE",
+      "color": "#FFFFFFFF",
+      "sorter": 1,
+      "order": 1
+    }
+  ]
+}

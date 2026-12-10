@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "servers": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Servidor de exemplo",
+      "description": "Dados fictícios para teste de interface",
+      "config_payload": {
+        "payload": null,
+        "sni": null
+      },
+      "config_v2ray": null,
+      "tls_version": "TLSv1.2",
+      "auth": {
+        "username": null,
+        "password": null,
+        "v2ray_uuid": null
+      },
+      "proxy": {
+        "host": "",
+        "port": 0
+      },
+      "server": {
+        "host": "example.invalid",
+        "port": 22
+      },
+      "dt_protocol": "TCP",
+      "dt_port": "8000",
+      "dns_server": {
+        "dns1": "",
+        "dns2": ""
+      },
+      "udp_ports": [
+        8000
+      ],
+      "mode": "SSH_DIRECT",
+      "status": "ACTIVE",
+      "url_check_user": "",
+      "icon": "",
+      "sorter": 1
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Servidores de teste",
+      "status": "ACTIVE",
+      "color": "#FFFFFFFF",
+      "sorter": 1,
+      "order": 1
+    }
+  ],
+  "cdns": []
+}
